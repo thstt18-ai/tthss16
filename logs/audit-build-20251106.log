@@ -1,0 +1,309 @@
+
+> rest-express@1.0.0 build
+> vite build && esbuild server/index.ts --platform=node --packages=external --bundle --format=esm --outdir=dist
+
+vite v7.1.12 building for production...
+[replit-cartographer] Error processing /home/runner/workspace/client/src/main.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+transforming...
+[replit-cartographer] Error processing /home/runner/workspace/client/src/App.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/pages/full-trade-flow.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/pages/social.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/pages/contract-pre-check.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/components/ui/toaster.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/components/ui/sidebar.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/components/ui/tooltip.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/components/theme-toggle.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/components/app-sidebar.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/components/theme-provider.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/pages/dashboard.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/pages/wallet.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/pages/settings.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/pages/ledger.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/pages/trade.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/pages/transactions.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/pages/documentation.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/pages/logs.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/pages/risk-management.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/components/ui/skeleton.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/pages/ai-assistant.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/pages/not-found.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/pages/advanced-trading.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/pages/auto-sign.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/pages/metamask-office.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/pages/safe.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/pages/users.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/pages/login.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/pages/contract-trading.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/pages/account.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+
+A PostCSS plugin did not pass the `from` option to `postcss.parse`. This may cause imported assets to be incorrectly transformed. If you've recently added a PostCSS plugin that raised this warning, please contact the package author to fix the issue.
+[replit-cartographer] Error processing /home/runner/workspace/client/src/components/ui/card.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/components/ui/button.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/components/ui/badge.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/components/ui/tabs.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/components/ui/alert.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/components/ui/dialog.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/components/ui/switch.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/components/ui/input.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/components/activity-feed.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/components/telegram-messages-panel.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/components/ui/alert-dialog.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/components/potential-opportunities-panel.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/components/performance-analytics.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/components/open-positions-panel.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/components/real-trading-status.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/components/metric-card.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/components/trading-health-dashboard.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/components/ui/separator.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/components/ui/progress.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/components/error-logs-detailed.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/components/ui/label.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/components/ui/select.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/components/trade-live-log.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/components/flash-loan-panel.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/components/ui/table.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/components/export-transactions.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/components/ui/scroll-area.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/components/token-whitelist-manager.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/components/webhook-manager.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/components/contract-authorization-manager.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/components/ui/radio-group.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/components/ui/form.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/components/ui/textarea.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/components/ui/slider.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/components/ui/checkbox.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/components/ui/toast.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/hooks/use-mobile.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/components/ui/sheet.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/components/ui/collapsible.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/components/ui/dropdown-menu.tsx: TypeError: traverse is not a function
+    at Object.handler (file:///home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs:57:11)
+    at async transform (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21139:16)
+    at async ModuleLoader.addModuleSource (file:///home/runner/workspace/node_modules/rollup/dist/es/shared/node-entry.js:21352:36)
+✓ 3254 modules transformed.
+rendering chunks...
+computing gzip size...
+../dist/public/index.html                                45.62 kB │ gzip:  14.64 kB
+../dist/public/assets/index-CtGL3Upq.css                112.02 kB │ gzip:  17.02 kB
+../dist/public/assets/contract-pre-check-BAsFG2eH.js      6.08 kB │ gzip:   2.38 kB
+../dist/public/assets/index-BiNmVnBF.js               1,349.16 kB │ gzip: 370.88 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 15.52s
+
+  dist/index.js  746.2kb
+
+⚡ Done in 46ms

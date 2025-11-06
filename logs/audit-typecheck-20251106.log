@@ -1,0 +1,5 @@
+
+> rest-express@1.0.0 check
+> tsc
+
+client/src/pages/MetaMaskOffice.tsx(838,68): error TS1003: Identifier expected.
