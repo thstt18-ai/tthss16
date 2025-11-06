@@ -23,20 +23,20 @@ export function EmergencyStop() {
   const handleEmergencyStop = async () => {
     setIsStopping(true);
     try {
-      const response = await apiRequest("POST", "/api/emergency/stop", {
+      const response: any = await apiRequest("POST", "/api/emergency/stop", {
         reason: "Manual emergency stop from UI",
       });
 
       if (response.success) {
         toast({
           title: "🚨 Emergency Stop Activated",
-          description: response.message,
+          description: response.message || "System stopped",
           variant: "destructive",
         });
       } else {
         toast({
           title: "Error",
-          description: response.message,
+          description: response.message || "Failed to stop",
           variant: "destructive",
         });
       }

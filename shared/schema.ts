@@ -393,6 +393,7 @@ export const flashLoanRequests = pgTable("flash_loan_requests", {
   txHash: text("tx_hash"),
   premium: text("premium"),
   gasCostUsd: text("gas_cost_usd"),
+  profitUsd: text("profit_usd"),
   error: text("error"),
 
   receiverContract: text("receiver_contract"),

@@ -85,7 +85,7 @@ export default function AutoSignPage() {
         addLog('ℹ️ MetaMask покажет окно "Sign" без расходов на газ');
         
         setError('Контракт не подписан. Нажмите "Подписать контракт" для EIP-712 подписи (0 газа)');
-        setLoading(falsese);
+        setLoading(false);
         return;
       }
 

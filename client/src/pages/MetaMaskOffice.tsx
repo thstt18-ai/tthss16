@@ -626,10 +626,7 @@ function StepTwo({ strategyConfig, setStrategyConfig }: {
 
   const executeMutation = useMutation({
     mutationFn: async (data: any) => {
-      return await apiRequest('/api/office/execute', {
-        method: 'POST',
-        body: JSON.stringify(data),
-      });
+      return await apiRequest('POST', '/api/office/execute', data);
     },
     onSuccess: () => {
       toast({
@@ -649,10 +646,7 @@ function StepTwo({ strategyConfig, setStrategyConfig }: {
 
   const saveStrategyMutation = useMutation({
     mutationFn: async (data: any) => {
-      return await apiRequest('/api/office/strategies', {
-        method: 'POST',
-        body: JSON.stringify(data),
-      });
+      return await apiRequest('POST', '/api/office/strategies', data);
     },
   });
 
@@ -674,7 +668,7 @@ function StepTwo({ strategyConfig, setStrategyConfig }: {
     let strategyId = strategyConfig.strategyId;
     
     if (!strategyId) {
-      const newStrategy = await saveStrategyMutation.mutateAsync({
+      const newStrategy: any = await saveStrategyMutation.mutateAsync({
         userId: 'demo-user-1',
         strategyType: strategyConfig.type,
         config: strategyConfig,
@@ -835,7 +829,7 @@ function StepThree({ strategyConfig, setStrategyConfig }: {
       </div>
 
       <div className="text-xs text-gray-500">
-        📱 Telegram-уведомления: PnL ≥ 10 USDT или health-factor < 1.1
+        📱 Telegram-уведомления: PnL &gt;= 10 USDT или health-factor &lt; 1.1
       </div>
     </div>
   );
@@ -858,10 +852,7 @@ function StepFour({ strategyConfig }: {
 
   const withdrawMutation = useMutation({
     mutationFn: async (amount: number) => {
-      return await apiRequest('/api/office/withdraw', {
-        method: 'POST',
-        body: JSON.stringify({ userId: 'demo-user-1', amount }),
-      });
+      return await apiRequest('POST', '/api/office/withdraw', { userId: 'demo-user-1', amount });
     },
     onSuccess: (data: any) => {
       toast({

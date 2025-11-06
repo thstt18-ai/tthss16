@@ -5,10 +5,10 @@ import { Skeleton } from "@/components/ui/skeleton";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { TrendingUp, TrendingDown, Target, PieChart, BarChart3, Activity } from "lucide-react";
 import { LineChart, Line, BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, Legend } from 'recharts';
-import type { PerformanceMetrics } from "@shared/schema";
+import type { PerformanceMetric } from "@shared/schema";
 
 export function PerformanceAnalytics() {
-  const { data: metrics, isLoading } = useQuery<PerformanceMetrics[]>({
+  const { data: metrics, isLoading } = useQuery<PerformanceMetric[]>({
     queryKey: ["/api/analytics/performance"],
   });
 

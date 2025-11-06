@@ -14,7 +14,7 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
-import { ArrowRight, Bridge, AlertCircle, CheckCircle } from "lucide-react";
+import { ArrowRight, Network, AlertCircle, CheckCircle } from "lucide-react";
 import { Alert, AlertDescription } from "@/components/ui/alert";
 
 interface BridgeSwapProps {
@@ -167,7 +167,7 @@ export function BridgeSwap({ onComplete }: BridgeSwapProps) {
     <Card data-testid="card-bridge-swap">
       <CardHeader>
         <CardTitle className="flex items-center gap-2">
-          <Bridge className="w-5 h-5" />
+          <Network className="w-5 h-5" />
           Cross-Chain Bridge
         </CardTitle>
         <CardDescription>
